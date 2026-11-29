@@ -1,9 +1,9 @@
 {
   "product": "PCOS FLS PRO",
-  "version": "11",
-  "minimumVersion": "11",
+  "version": "11 K2",
+  "minimumVersion": "11 K2",
   "releaseDate": "2026-11-29",
-  "releaseNotes": "Official PCOS FLS PRO 11 release.",
+  "releaseNotes": "Official PCOS FLS PRO 11 K2 release.",
   "downloads": {
     "windows": "https://github.com/gabchanel35-dot/pcos-updates/releases/download/v11/PCOS%20FLS%20PRO%2011%20Setup%2011.0.0.exe",
     "android": "https://github.com/gabchanel35-dot/pcos-updates/releases/download/v11/PCOS%20FLS%20PRO%2011.apk"
