@@ -1,7 +1,7 @@
 {
   "product": "PCOS FLS PRO",
-  "version": "10.1",
-  "minimumVersion": "10.1",
+  "version": "10.0",
+  "minimumVersion": "10.0",
   "releaseDate": "2026-11-29",
   "releaseNotes": "Initial PCOS FLS PRO 10 release.",
   "downloads": {
