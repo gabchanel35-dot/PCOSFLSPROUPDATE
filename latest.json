@@ -1,12 +1,12 @@
 
 {
   "product": "PCOS FLS PRO",
-  "version": "11 K2 NEW",
-  "minimumVersion": "11 K2 NEW",
-  "releaseDate": "2026-11-29",
-  "releaseNotes": "Official PCOS FLS PRO 11 K2 release.",
+  "version": "11 K3",
+  "minimumVersion": "11 K3",
+  "releaseDate": "2026-12-3",
+  "releaseNotes": "PCOS FLS PRO 11 K3: BUG FIXES, CONTROL CENTER, DEVELOPMENT OF WIFI AND BLUETOOTH SUPPORT",
   "downloads": {
     "windows": "https://github.com/gabchanel35-dot/PCOSFLSPROUPDATE/releases/download/UPDATE/PCOS.FLS.PRO.11.Setup.11.0.0.exe",
-    "android": "https://github.com/gabchanel35-dot/PCOSFLSPROUPDATE/releases/download/UPDATE/PCOS.FLS.PRO.11.K2.NEW.apk"
+    "android": "https://github.com/gabchanel35-dot/PCOSFLSPROUPDATE/releases/download/UPDATE/PCOS.FLS.PRO.11.apk"
   }
 }
